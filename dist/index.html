@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ZenChain ZTC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="top">
+      <div class="logo-box">
+        <img id="ztcLogo" src="https://i.imgur.com/bURhDDi.jpeg" alt="ZenChain ZTC Logo" />
+      </div>
+
+      <div class="title">
+        <h1>ZenChain ZTC</h1>
+        <p class="tag">Smart Contract Deployer</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="controls">
+        <button id="connectBtn">🔗 Connect Wallet</button>
+      </div>
+
+      <section class="deploy-section">
+        <h2>Deploy Contract</h2>
+
+        <label>Contract ABI (JSON, optional)</label>
+        <textarea id="abiInput" placeholder='Paste ABI JSON here' rows="4"></textarea>
+
+        <label>Contract Bytecode (starts with 0x)</label>
+        <textarea id="bytecodeInput" placeholder="Paste bytecode here (0x...)" rows="3"></textarea>
+
+        <label>Constructor args (JSON array)</label>
+        <input id="ctorInput" placeholder='e.g. ["ZenChain","ZTC",18,1000000]' />
+
+        <div class="row actions">
+          <button id="estimateBtn">🔍 Estimate Gas</button>
+          <button id="deployBtn" class="primary">🚀 Deploy</button>
+        </div>
+
+        <div id="status" class="status">Not connected</div>
+        <div id="result" class="result"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="socials">
+        <a href="https://discord.gg/zenchain" target="_blank">Discord</a>
+        <a href="https://twitter.com/zen_chain/" target="_blank">Twitter</a>
+      </div>
+      <div class="copyright">ZenChain ZTC © 2025</div>
+    </footer>
+  </div>
+
+  <!-- ethers.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6/dist/ethers.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
